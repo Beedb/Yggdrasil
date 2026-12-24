@@ -1,4 +1,15 @@
-# Yggdrasil
+<img src="assets/header.svg" alt="Yggdrasil" width="100%">
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-252B35?style=flat-square&logo=python&logoColor=77C7B0" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-252B35?style=flat-square&logo=javascript&logoColor=77C7B0" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML-252B35?style=flat-square&logo=html5&logoColor=77C7B0" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-252B35?style=flat-square&logo=css&logoColor=77C7B0" alt="CSS">
+</p>
+
+<p align="center">
+  <a href="#como-instalar">Instalação</a> · <a href="#configuração-opcional">Configuração</a> · <a href="#segurança">Segurança</a> · <a href="#licença">Licença</a>
+</p>
 
 Painel pessoal que roda no seu computador: links, agenda, tarefas, notas e email (Outlook, Gmail e outros por IMAP), com compilado diário das newsletters feito por IA (Gemini), temas claros e escuros e um app Android que avisa de email novo e compromissos.
 
